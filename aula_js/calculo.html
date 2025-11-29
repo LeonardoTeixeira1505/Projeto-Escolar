@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="icon" href="img\gon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculos em JS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script>
+        function verDados(){
+            var nome;
+            var idade;
+            var altura;
+            nome= window.prompt('Digite seu nome: ');
+            idade= window.prompt('Digite sua idade: ');
+            altura= window.prompt('Digite sua altura: ');
+            window.alert('Nome '+nome+' \nIdade '+idade+' anos.\nAltura: '+altura+' metros.');
+            
+        }
+    </script>
+<script src="js/js.js"></script>
+</head>
+<body>
+    <main class="container-fluid">
+        <h1 class="text-center">Calculos com JS Externo - uso de botões</h1>
+        <hr>
+
+        <h2>Relembrando JS Inline</h2>
+        <button class="btn btn-dark" onClick="alert('Funfa')"> Inline </button>
+
+        
+        <h2>Relembrando JS Incorporado</h2>
+        <button class="btn btn-dark" onClick="verDados()"> Incorporado </button>
+
+        <h2>Trabalhando com Cálculos - JS Externo</h2>
+        <button class="btn btn-dark" onClick="verSoma()"> Somar Valores </button>
+        <button class="btn btn-dark" onClick="verSub()"> Subtrair Valores </button>
+        <button class="btn btn-dark" onClick="verMult()"> Multiplicar Valores </button>
+        <button class="btn btn-dark" onClick="verDiv()"> Dividir Valores </button>
+        <button class="btn btn-dark" onClick="verResto()"> Verificar Resto </button>
+        <button class="btn btn-dark" onClick="calcMedia()"> Calcular Média </button>
+    </main>
+    <h2>Atividades com cálculo - JS Externo</h2>
+    <button class="btn btn-info" onClick="Exercicio01()"> Exercicio 01 </button>
+    <button class="btn btn-info" onClick="Exercicio02()"> Exercicio 02 </button>
+    <button class="btn btn-info" onClick="Exercicio03()"> Exercicio 03 </button>
+    <hr>
+    <button class="btn btn-info" onClick="Exercicio04()"> Exercicio 04 </button>
+    <button class="btn btn-info" onClick="Exercicio05()"> Exercicio 05 </button>
+    <button class="btn btn-info" onClick="Exercicio06()"> Exercicio 06 </button>
+    <button class="btn btn-info" onClick="Exercicio07()"> Exercicio 07 </button>
+    <hr>
+    <h2 class="text-center">Laços de repetição</h2>
+    <button class="btn btn-info" onClick="Exercicio01Laco()"> Exercicio 01 </button>
+    <button class="btn btn-info" onClick="Exercicio02Laco()"> Exercicio 02 </button>
+    <button class="btn btn-info" onClick="Exercicio03Laco()"> Exercicio 03 </button>
+</body>
+</html>

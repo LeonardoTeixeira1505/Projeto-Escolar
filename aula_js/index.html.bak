@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+	<head>
+		<link rel="icon" href="img\gon.ico">
+		<meta charset="UTF-8">
+		<meta name="author" content="LeonardoT::leonardoteixeira@gmail.com">
+		<title>
+		
+			kurapika
+		</title>
+		
+		<script>
+			window.alert("Olá Mundo");
+			
+			window.document.write("Boa Tarde!");
+			
+			function mostrarDados(){
+				//Declarando variavel
+				var nome;
+				var sobrenome;
+				var idade;
+				var peso;
+				nome = 'Leonardo';
+				sobrenome = 'Teixeira';
+				idade = '17';
+				peso = '60';
+				alert(nome+ ' ' +sobrenome+ ' tem '+idade+ ' anos');
+			
+			}
+			
+		</script>
+		
+	</head>
+	<body>
+		<h1> Kurapika is what</h1>
+		<hr>
+		<p>
+			kurapika😳is🤸‍♀️now✨🌊drowning🌊✨in😁an🐸indescribable💋emptiness❤ HAPPY GUITAR SOLO 
+			<br> 
+			Leonardo Teixeira
+			<br>
+		</p>
+		<hr>
+		<h2> Exemplo 01- Fechar Janela </h2>
+		<input type="button" name="fechar" value="Fechar Janela" onClick="window.close()">
+		<hr>
+		
+		<h2> Exemplo 02 - Imprimir Documeto </h2>
+		<input type="button" name="imprime" value="Imprimir" onClick="window.print()">
+		<hr>
+		
+		<h2> Exemplo 03 - Abrir URL </h2>
+		<input type="button" name="abrir" value="Abrir URL" onClick="window.open('https://www.maujor.com/')">
+		<br><hr>
+		<input type="button" name="abrir" value="Kurapika is drowning in an indescribable emptiness" onClick="window.open('https://www.youtube.com/watch?v=PCtk_TtCXeI')">
+		<hr>
+		
+		<h2> Exemplo 04 - Botão Confirmar </h2>
+		<input type="button" name="confirma" value="Confirma" onClick="window.confirm('Deseja continuar?')">
+		
+		<hr>
+		
+		<h2> Exemplo 05 - Botão dar Oi </h2>
+		<input type="button" name="oi" value="Dar Oi" onClick="window.alert('Oii')">
+		
+		
+		<button onClick="window.alert('buchaa')">  exemplo de botão bucha </button>
+		
+		<hr>
+		
+		<h2> Exemplo 06 - Mostrar Dados </h2>
+		<input type="button" name="dados" value="Mostrar Dados" onClick="mostrarDados()">
+	
+		
+		<img src="img\kurapika">
+	</body>
+</html>

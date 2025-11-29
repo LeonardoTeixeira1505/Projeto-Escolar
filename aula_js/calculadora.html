@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="shortcut icon" href="img/gon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        *{
+            text-align: center;
+        }
+        table{
+            margin: 0 auto;
+            border: 4px groove chocolate;
+        }
+        h1{
+            font-family: verdana;
+        }
+        .botao input{
+            width: 35px;
+            margin: 1px;
+            padding: 2px;
+        }
+    </style>
+    <script type="text/javascript" src="js/js.js"></script>
+</head>
+<body>
+    <h1> CALCULADORA </h1>
+    <form name="calc">
+        <table>
+            <tr>
+                <td>
+                    <input type="text" name="tela" style="text-align: right;" disabled id="tela">
+                </td>
+            </tr>
+
+            <tr class="botao">
+            <td>
+                <input type="button" name="sete" value="7" onclick="calc.tela.value += '7'">
+                <input type="button" name="oito" value="8"  onclick="calc.tela.value += '8'">
+                <input type="button" name="nove" value="9"  onclick="calc.tela.value += '9'">
+                <input type="button" name="div" value="/"  onclick="calc.tela.value += ' / '">
+            </td>
+        </tr>
+        <tr class="botao">
+            <td>
+                <input type="button" name="quatro" value="4"  onclick="calc.tela.value += '4'">
+                <input type="button" name="cinco" value="5"  onclick="calc.tela.value += '5'">
+                <input type="button" name="seis" value="6"  onclick="calc.tela.value += '6'">
+                <input type="button" name="mult" value="*"  onclick="calc.tela.value += ' * '" >
+            </td>
+        </tr>
+        <tr class="botao">
+            <td>
+                <input type="button" name="um" value=" 1 "  onclick="calc.tela.value += '1'">
+                <input type="button" name="dois" value=" 2 "  onclick="calc.tela.value += '2'">
+                <input type="button" name="tres" value=" 3 "  onclick="calc.tela.value += '3'">
+                <input type="button" name="sub" value=" - "  onclick="calc.tela.value += ' - '">
+            </td>
+        </tr>
+        <tr class="botao">
+            <td>
+                <input type="button" name="pont" value=" . "  onclick="calc.tela.value += '.'">
+                <input type="button" name="zero" value=" 0 "  onclick="calc.tela.value += '0'">
+                <input type="button" name="som" value=" + "  onclick="calc.tela.value += ' + '">
+                <input type="button" name="igu" value=" = " onclick="calc.tela.value = eval(calc.tela.value)">
+            </td>
+        </tr>
+        <tr class="botao">
+            <td>
+                <input type="button" name="limpa" value=" C " style="width: 76px;"  onclick="calc.tela.value = ''">
+                <input type="button" name="apagaum" value=" &larr; "  onclick="apagarUm()">
+                <input type="button" name="raiz" value=" &radic;"  onclick="extrairRaiz()">
+            </td>
+        </tr>
+        
+        </table>
+        <tr>
+            <p><a href="index.html"> Voltar</a></p>
+    </form>
+    
+</body>
+</html>

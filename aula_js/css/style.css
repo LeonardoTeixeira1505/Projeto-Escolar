@@ -1,0 +1,11 @@
+@charset "utf-8";
+
+body{
+    background-color: linen;
+}
+
+h1{
+    text-align: center;
+    color:crimson;
+    text-shadow: 2px 2px 2px lightcoral;
+}
